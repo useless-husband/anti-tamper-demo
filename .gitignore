@@ -1,0 +1,9 @@
+# 生成物(由 lictool.py 產生,綁本機,勿上傳)
+license.key
+manifest.json
+
+# Python / macOS
+__pycache__/
+*.pyc
+.DS_Store
+*.log
